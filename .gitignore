@@ -6,6 +6,14 @@ data/
 
 # macOS
 .DS_Store
+._*
+
+# Editor / tool config
+.claude/
+.obsidian/
+
+# Experiment outputs
+results/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
